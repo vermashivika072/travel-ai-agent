@@ -249,7 +249,7 @@ for sender, msg in st.session_state.chat_history:
         st.markdown(f"<div class='user-bubble'>🧑 {msg}</div>", unsafe_allow_html=True)
     else:
         st.markdown(f"<div class='bot-bubble'>🤖 {msg}</div>", unsafe_allow_html=True)
-
+ 
 
 
 
