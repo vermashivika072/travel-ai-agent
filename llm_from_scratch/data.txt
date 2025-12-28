@@ -1,0 +1,4 @@
+this is a simple language model
+language models learn patterns from data
+artificial intelligence is powerful
+
